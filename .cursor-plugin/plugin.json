@@ -1,0 +1,22 @@
+{
+  "name": "homie",
+  "displayName": "Homie",
+  "version": "1.0.0",
+  "description": "Find warm intros through your Homie network and draft requests grounded in real relationships.",
+  "author": {
+    "name": "Homie Labs Oy",
+    "email": "support@usehomie.com"
+  },
+  "homepage": "https://app.usehomie.com/docs/mcp/overview",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "keywords": [
+    "intros",
+    "introductions",
+    "sales",
+    "partnerships",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "repository": "https://github.com/usehomie/homie-cursor-plugin"
+}
